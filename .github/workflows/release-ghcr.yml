@@ -78,6 +78,6 @@ jobs:
           build-args: |
             CUDA_VERSION=12.9.1
             BUILD_TYPE=all
+            BRANCH_TYPE=local
             GRACE_BLACKWELL=0
             INSTALL_FLASHINFER_JIT_CACHE=1
-            SGL_VERSION=${{ steps.version.outputs.version }}
